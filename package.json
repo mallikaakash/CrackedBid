@@ -1,0 +1,14 @@
+{
+  "name": "hackbid",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Monad Hackers — a live on-chain outbid leaderboard for builders",
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "contracts:build": "pnpm --filter @hackbid/contracts build",
+    "contracts:test": "pnpm --filter @hackbid/contracts test",
+    "contracts:deploy": "pnpm --filter @hackbid/contracts deploy:monad",
+    "web:dev": "pnpm --filter @hackbid/web dev",
+    "web:build": "pnpm --filter @hackbid/web build"
+  }
+}

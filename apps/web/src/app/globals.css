@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Archivo Black";
+  --font-body: "Space Grotesk";
+  --font-mono: "Space Mono";
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: theme("colors.paper");
+  color: theme("colors.ink");
+  font-family: theme("fontFamily.body");
+  font-weight: 500;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Committed single-look design (loud flat palette on a painted ground). */
+
+@layer components {
+  .btn-brutal {
+    @apply font-display uppercase text-sm border-3.5 border-ink rounded-[12px] shadow-brutal-sm
+      px-5 py-3 cursor-pointer bg-monad text-white transition-transform;
+  }
+  .btn-brutal:hover {
+    @apply -translate-x-px -translate-y-px;
+    box-shadow: 5px 5px 0 theme("colors.ink");
+  }
+  .btn-brutal:active {
+    @apply translate-x-1 translate-y-1 shadow-none;
+  }
+  .btn-brutal:focus-visible {
+    @apply outline outline-[3px] outline-hot outline-offset-[3px];
+  }
+  .btn-brutal:disabled {
+    @apply opacity-60 cursor-not-allowed translate-x-0 translate-y-0 shadow-brutal-sm;
+  }
+  .pill {
+    @apply inline-block bg-panel-cream border-[2.5px] border-ink rounded-full font-mono font-bold
+      text-[11px] uppercase px-3 py-1 tracking-wide;
+  }
+  .panel {
+    @apply border-3.5 border-ink rounded-chunk shadow-brutal;
+  }
+}
+
+/* Reduced motion: kill the marquee + pop */
+@media (prefers-reduced-motion: reduce) {
+  .animate-scroll,
+  .animate-pop {
+    animation: none !important;
+  }
+}
