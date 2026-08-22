@@ -34,7 +34,7 @@ contract HackerBoard is Ownable, ReentrancyGuard {
     uint256 public constant BPS = 10_000;
 
     /// Prize split for ranks 1..10 (sums to 10000).
-    uint16[10] public SHARES = [3000, 2000, 1400, 1000, 700, 500, 400, 300, 200, 500];
+    uint16[10] public SHARES = [3000, 2000, 1400, 1000, 800, 600, 400, 300, 300, 200];
 
     uint256 public immutable seasonId;
     uint256 public immutable seasonEnd;

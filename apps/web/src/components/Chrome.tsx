@@ -1,7 +1,7 @@
 import { ReactNode } from "react";
 
 /** Fixed oversized rotated wordmark behind everything (tone-on-tone). */
-export function BgWord({ word = "OUTBID" }: { word?: string }) {
+export function BgWord({ word = "CRACKEDBID" }: { word?: string }) {
   return (
     <div className="fixed inset-0 z-0 flex flex-col justify-center overflow-hidden pointer-events-none" aria-hidden>
       {[0, 1, 2].map((i) => (

@@ -5,10 +5,8 @@
   "scripts": {
     "build": "hardhat compile",
     "test": "hardhat test",
-    "deploy:monad": "hardhat run scripts/deploy.ts --network monadTestnet",
-    "deploy:local": "hardhat run scripts/deploy.ts --network hardhat",
-    "seed:monad": "hardhat run scripts/seed.ts --network monadTestnet",
     "deploy:board": "hardhat run scripts/deploy-board.ts --network monadTestnet",
+    "deploy:local": "hardhat run scripts/deploy-board.ts --network hardhat",
     "seed:board": "hardhat run scripts/seed-board.ts --network monadTestnet",
     "node": "hardhat node"
   },

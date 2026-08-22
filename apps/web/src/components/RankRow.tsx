@@ -45,11 +45,10 @@ export function RankRow({
         if (e.key === "Enter") open();
       }}
       title={`Open ${row.handle} on GitHub`}
-      className={`${color} border-3.5 border-ink rounded-chunk shadow-brutal p-5 grid gap-4 items-center cursor-pointer transition-transform hover:-translate-y-0.5`}
-      style={{ gridTemplateColumns: "auto 1fr auto" }}
+      className={`${color} border-3.5 border-ink rounded-chunk shadow-brutal p-4 sm:p-5 flex flex-col gap-3 sm:grid sm:gap-4 sm:items-center sm:grid-cols-[auto_1fr_auto] cursor-pointer transition-transform hover:-translate-y-0.5`}
     >
       <div
-        className={`font-display text-4xl w-[74px] h-[74px] flex items-center justify-center border-3.5 border-ink rounded-[16px] shadow-brutal-sm ${
+        className={`font-display text-3xl w-14 h-14 sm:text-4xl sm:w-[74px] sm:h-[74px] flex items-center justify-center border-3.5 border-ink rounded-[16px] shadow-brutal-sm shrink-0 ${
           rank === 1 ? "bg-gold" : "bg-panel-cream"
         }`}
       >
@@ -64,7 +63,7 @@ export function RankRow({
             alt=""
             width={52}
             height={52}
-            className="shrink-0 border-3.5 border-ink rounded-[14px] bg-panel-cream object-cover"
+            className="shrink-0 w-11 h-11 sm:w-[52px] sm:h-[52px] border-3.5 border-ink rounded-[14px] bg-panel-cream object-cover"
           />
           <div className="min-w-0">
             <div className="flex items-center gap-2 flex-wrap">
@@ -110,11 +109,11 @@ export function RankRow({
       </div>
 
       <div
-        className="flex flex-col items-end gap-2 text-right"
+        className="flex flex-row items-center justify-between gap-3 w-full border-t-3.5 border-ink/15 pt-3 sm:w-auto sm:border-t-0 sm:pt-0 sm:flex-col sm:items-end sm:gap-2 sm:text-right"
         onClick={(e) => e.stopPropagation()}
       >
         <div>
-          <b className="font-display text-3xl leading-none block tabular-nums">{fmtMon(row.backing)}</b>
+          <b className="font-display text-2xl sm:text-3xl leading-none block tabular-nums">{fmtMon(row.backing)}</b>
           <span className="font-mono text-[11px] uppercase opacity-70">MON backing</span>
           <div className="font-mono text-[11px] opacity-70">
             {row.backerCount} {row.backerCount === 1 ? "backer" : "backers"}

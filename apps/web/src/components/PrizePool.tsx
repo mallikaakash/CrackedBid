@@ -5,7 +5,7 @@ import { formatEther } from "viem";
 import { fmtDuration } from "@/lib/format";
 import type { BoardState } from "@/lib/types";
 
-const SHARES = [30, 20, 14, 10, 7, 5, 4, 3, 2, 5];
+const SHARES = [30, 20, 14, 10, 8, 6, 4, 3, 3, 2];
 
 /** Hero: the live prize pool + countdown + who's #1. */
 export function PrizePool({ board, championHandle }: { board: BoardState; championHandle?: string }) {

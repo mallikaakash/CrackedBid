@@ -5,14 +5,12 @@ import {ERC721} from "@openzeppelin/contracts/token/ERC721/ERC721.sol";
 import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
 
 /// @title ChampionBadge
-/// @notice Soulbound (non-transferable) badges awarded at the end of a Monad
-///         Hackers season. Two flavours: CHAMPION (the hacker who held the
-///         Throne at season end) and KINGMAKER (their final top backer).
-/// @dev Minting is restricted to the owner, which is the HackerThrone contract.
+/// @notice Soulbound (non-transferable) badge awarded at the end of a CrackedBid
+///         season to the CHAMPION — the hacker with the most backing at season end.
+/// @dev Minting is restricted to the owner, which is the HackerBoard contract.
 contract ChampionBadge is ERC721, Ownable {
     enum Kind {
-        Champion,
-        Kingmaker
+        Champion
     }
 
     uint256 public nextId = 1;
@@ -22,9 +20,9 @@ contract ChampionBadge is ERC721, Ownable {
 
     event BadgeMinted(address indexed to, uint256 indexed tokenId, Kind kind, uint256 indexed season);
 
-    constructor(address initialOwner) ERC721("Monad Hackers Champion", "THRONE") Ownable(initialOwner) {}
+    constructor(address initialOwner) ERC721("CrackedBid Champion", "CRACKED") Ownable(initialOwner) {}
 
-    /// @notice Mint a soulbound badge. Only callable by the owner (HackerThrone).
+    /// @notice Mint a soulbound badge. Only callable by the owner (HackerBoard).
     function mint(address to, Kind kind, uint256 season) external onlyOwner returns (uint256 tokenId) {
         tokenId = nextId++;
         kindOf[tokenId] = kind;
@@ -43,6 +41,6 @@ contract ChampionBadge is ERC721, Ownable {
     }
 
     function _baseURI() internal pure override returns (string memory) {
-        return "https://monadhackers.xyz/badge/";
+        return "https://crackedbid.xyz/badge/";
     }
 }

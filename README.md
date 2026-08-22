@@ -54,9 +54,10 @@ load-bearing, not decorative.
 
 | Rank | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Share | 30% | 20% | 14% | 10% | 7% | 5% | 4% | 3% | 2% | 5% |
+| Share | 30% | 20% | 14% | 10% | 8% | 6% | 4% | 3% | 3% | 2% |
 
-Set in the contract as basis points summing to 10,000.
+Set in the contract as basis points summing to 10,000 — a strictly non-increasing
+decay, so a higher rank never pays less than a lower one.
 
 ### Seasons
 
