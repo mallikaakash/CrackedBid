@@ -18,10 +18,10 @@ pool is split trustlessly among the **top 10**, and **#1 mints a soulbound badge
 
 | Contract | Address |
 |---|---|
-| HackerBoard | [`0xCDE1D9cAD097085269E35cfe04a533122e7566Bc`](https://testnet.monadexplorer.com/address/0xCDE1D9cAD097085269E35cfe04a533122e7566Bc) |
-| ChampionBadge | [`0xB3e39613eEa01E1fABd06f258A54d1B114A392d5`](https://testnet.monadexplorer.com/address/0xB3e39613eEa01E1fABd06f258A54d1B114A392d5) |
+| HackerBoard | [`0xa39BcFf31ccfa429EAC3e9e3c6077AF9306B8c8D`](https://testnet.monadexplorer.com/address/0xa39BcFf31ccfa429EAC3e9e3c6077AF9306B8c8D) |
+| ChampionBadge | [`0x9359F215560FbDD44FeFd8098cf5743dF8981DeA`](https://testnet.monadexplorer.com/address/0x9359F215560FbDD44FeFd8098cf5743dF8981DeA) |
 
-Deploy block `55813732`. These are the frontend's built-in defaults, so the app
+Deploy block `55909195`. These are the frontend's built-in defaults, so the app
 connects to the live contract out of the box — override with `NEXT_PUBLIC_*` env
 vars when you redeploy (see **Deploy a new season** below).
 

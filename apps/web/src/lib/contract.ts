@@ -6,9 +6,9 @@ export { hackerBoardAbi, championBadgeAbi };
 // Live Monad testnet deployment (season 1). Public addresses, shipped as
 // defaults so the app connects out of the box. Override via env when you
 // redeploy (NEXT_PUBLIC_BOARD_ADDRESS / _BADGE_ADDRESS / _DEPLOY_BLOCK).
-const DEFAULT_BOARD = "0xCDE1D9cAD097085269E35cfe04a533122e7566Bc";
-const DEFAULT_BADGE = "0xB3e39613eEa01E1fABd06f258A54d1B114A392d5";
-const DEFAULT_DEPLOY_BLOCK = "55813732";
+const DEFAULT_BOARD = "0xa39BcFf31ccfa429EAC3e9e3c6077AF9306B8c8D";
+const DEFAULT_BADGE = "0x9359F215560FbDD44FeFd8098cf5743dF8981DeA";
+const DEFAULT_DEPLOY_BLOCK = "55909195";
 
 const RAW_BOARD = process.env.NEXT_PUBLIC_BOARD_ADDRESS || DEFAULT_BOARD;
 const RAW_BADGE = process.env.NEXT_PUBLIC_BADGE_ADDRESS || DEFAULT_BADGE;
