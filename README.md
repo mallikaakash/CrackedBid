@@ -144,3 +144,4 @@ pnpm web:dev                 # run the frontend (demo data until addresses are s
 - **GitHub API at build time.** In the sandbox `api.github.com` may be blocked,
   so `/api/card` falls back to its deterministic path there; it works normally
   in a real deployment.
+# CrackedBid
