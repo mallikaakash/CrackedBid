@@ -26,6 +26,7 @@
 | 2 | **Smart contract (Monad testnet)** | [`0xa39BcFf31ccfa429EAC3e9e3c6077AF9306B8c8D`](https://testnet.monadexplorer.com/address/0xa39BcFf31ccfa429EAC3e9e3c6077AF9306B8c8D) |
 | 3 | **Live URL** | https://cracked-bid.vercel.app |
 | 4 | **Deployment** | Publicly hosted on Vercel · contract live on **Monad Testnet (chain 10143)** |
+| 5 | **Social Link** | https://x.com/malliktwts/status/2091133393765273864 |
 
 ---
 
