@@ -5,9 +5,11 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { useLeaderboard } from "@/hooks/useLeaderboard";
 import { useCards } from "@/hooks/useCards";
+import { useStats } from "@/hooks/useStats";
 import { BgWord, Frame, Marquee } from "@/components/Chrome";
 import { TopBar } from "@/components/TopBar";
 import { PrizePool } from "@/components/PrizePool";
+import { HeaderStats } from "@/components/HeaderStats";
 import { FinalizeBar } from "@/components/FinalizeBar";
 import { RankRow } from "@/components/RankRow";
 
@@ -15,6 +17,7 @@ export default function Home() {
   const { data: board, isLoading } = useLeaderboard();
   const handles = board?.rows.map((r) => r.handle) ?? [];
   const cards = useCards(handles);
+  const { stats, trackClick } = useStats(handles);
   const rows = (board?.rows ?? []).map((r) => ({ ...r, card: r.card ?? cards[r.handle] }));
 
   const champHandle = rows[0]?.handle;
@@ -37,6 +40,7 @@ export default function Home() {
         <Marquee items={ticker} />
 
         {board && <PrizePool board={board} championHandle={champHandle} />}
+        {board && <HeaderStats board={board} visitors={stats?.visitors} />}
         {board && <FinalizeBar board={board} />}
 
         <div className="inline-block bg-ink text-panel-yellow font-display text-[13px] uppercase tracking-wide px-3.5 py-1.5 rounded-[10px] my-3 -rotate-1">
@@ -48,7 +52,13 @@ export default function Home() {
           {isLoading && <p className="font-display text-xl">Loading…</p>}
           <AnimatePresence>
             {rows.map((row, i) => (
-              <RankRow key={row.hackerId} row={row} rank={i + 1} />
+              <RankRow
+                key={row.hackerId}
+                row={row}
+                rank={i + 1}
+                clicks={stats?.clicks?.[row.handle.toLowerCase()]}
+                onOpen={trackClick}
+              />
             ))}
           </AnimatePresence>
           {board && rows.length === 0 && (

@@ -10,7 +10,7 @@ export function TopBar() {
   return (
     <div className="flex flex-wrap items-center justify-between gap-3 mb-3.5">
       <Link href="/" className="font-display text-2xl uppercase tracking-tight">
-        Monad<span className="text-monad">Hackers</span>
+        Cracked<span className="text-monad">Bid</span>
       </Link>
       <div className="flex items-center gap-2">
         <WithdrawButton />

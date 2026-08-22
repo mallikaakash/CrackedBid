@@ -3,7 +3,7 @@ import type { HackerCard, HackerMetric } from "./types";
 const GH = "https://api.github.com";
 
 function headers(): HeadersInit {
-  const h: HeadersInit = { Accept: "application/vnd.github+json", "User-Agent": "monad-hackers" };
+  const h: HeadersInit = { Accept: "application/vnd.github+json", "User-Agent": "crackedbid" };
   if (process.env.GITHUB_TOKEN) h.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
   return h;
 }

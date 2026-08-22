@@ -2,7 +2,7 @@
   "name": "hackbid",
   "private": true,
   "version": "0.1.0",
-  "description": "Monad Hackers — a live on-chain outbid leaderboard for builders",
+  "description": "CrackedBid — a live on-chain attention market for cracked hackers",
   "packageManager": "pnpm@10.33.0",
   "scripts": {
     "contracts:build": "pnpm --filter @hackbid/contracts build",

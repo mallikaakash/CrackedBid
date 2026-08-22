@@ -1,6 +1,6 @@
-# Monad Hackers 🏆
+# CrackedBid 🏆
 
-A live **on-chain outbid leaderboard** for hackers, built for Monad Blitz.
+A live **on-chain attention market for cracked hackers**, built for Monad Blitz.
 
 Hackers claim a profile, an AI reads their public GitHub activity to build a
 **hacker card**, and the community competes for rank by **backing and outbidding**

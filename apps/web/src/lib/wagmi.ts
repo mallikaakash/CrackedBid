@@ -8,7 +8,7 @@ import { monadTestnet } from "./chain";
 const projectId = process.env.NEXT_PUBLIC_WALLETCONNECT_ID || "hackbid_demo_placeholder";
 
 export const wagmiConfig = getDefaultConfig({
-  appName: "Monad Hackers",
+  appName: "CrackedBid",
   projectId,
   chains: [monadTestnet],
   ssr: true,
